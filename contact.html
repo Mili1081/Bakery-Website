@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head> <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>North Star Bakery - Contact</title>
+</head>
+<body>
+    <header>
+        <img src="image/image:bakery-logo_c.png" alt="North Star Bakery logo showing a loaf of bread with a wheat stalk" width="150">
+        <h1>North Star Bakery</h1>
+        <nav aria-label="Main Navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html" aria-current="page">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2>Visit Us</h2>
+            <img src="image/image:bakery-storefront_c.jpg" alt="North Star Bakery storefront window displaying wooden crates of crusty breads, loaves, and pastries">
+            <address>
+                412 East Superior Street<br>
+                Duluth, MN 55802<br>
+                Phone: <a href="tel:+12185550148">(218) 555-0148</a><br>
+                Email: <a href="mailto:hello@northstarbakery.example">hello@northstarbakery.example</a>
+            </address>
+            <p><strong>Hours:</strong> Tuesday–Sunday, 7:00 AM – 4:00 PM (Closed Mondays)</p>
+        </section>
+        <section>
+            <h2>Send an Inquiry or Order Request</h2>
+            <form action="submit-inquiry.html" method="post">
+                <fieldset>
+                    <legend>Contact Information</legend>
+                    <div>
+                        <label for="full-name">Full Name</label><br>
+                        <input type="text" id="full-name" name="full-name" minlength="2" maxlength="80" required>
+                    </div>
+                    <div>
+                        <label for="email">Email Address</label><br>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div>
+                        <label for="phone">Phone Number (format: 555-555-5555)</label><br>
+                        <input type="tel" id="phone" name="phone" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" required>
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <legend>Order or Inquiry Details</legend>
+                    <div>
+                        <label for="topic">Inquiry Type</label><br>
+                        <select id="topic" name="topic" required>
+                            <option value="general">General Question</option>
+                            <option value="pastry-box">Assorted Pastry Box of 12</option>
+                            <option value="catering">Event Catering or Custom Order</option>
+                            <option value="wholesale">Wholesale Partnership</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="quantity">Estimated Item or Guest Count (1–200)</label><br>
+                        <input type="number" id="quantity" name="quantity" min="1" max="200" required>
+                    </div>
+                    <div>
+                        <label for="message">Message</label><br>
+                        <textarea id="message" name="message" rows="5" minlength="10" maxlength="500" required></textarea>
+                    </div>
+                </fieldset>
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 North Star Bakery &bull; 412 East Superior Street, Duluth, MN 55802 &bull; Open Tuesday–Sunday, 7:00 AM – 4:00 PM.</p>
+    </footer>
+</body>
+</html>
