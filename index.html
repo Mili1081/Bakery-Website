@@ -1,14 +1,18 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><link rel="stylesheet" href="style.css">
+<head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>North Star Bakery - Home</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
     <header>
-        <img src="image/image:bakery-logo_c.png" alt="North Star Bakery logo showing a loaf of bread with a wheat stalk" width="150">
-        <h1>North Star Bakery</h1>
+        <div class="brand">
+            <img class="logo" src="image/image:bakery-logo_c.png" alt="North Star Bakery logo showing a loaf of bread with a wheat stalk" width="150">
+            <h1>North Star Bakery</h1>
+        </div>
         <nav aria-label="Main Navigation">
             <ul>
                 <li><a href="index.html" aria-current="page">Home</a></li>
@@ -21,19 +25,30 @@
     <main>
         <section>
             <h2>Freshly Baked Every Morning in Duluth</h2>
-            <picture>
-                <source media="(min-width: 768px)" srcset="image/image:bakery-feature-large_c.png">
-                <img src="image/image:bakery-feature-small_c.png" alt="Display case of freshly baked cookies, pastries, and sweet breads at North Star Bakery" width="600">
-            </picture>
-            <p>At North Star Bakery, we craft small-batch Nordic-inspired breads, laminated pastries, and seasonal galettes using regional flour, cultured butter, and long, slow fermentation.</p>
+            <div class="media-row">
+                <picture>
+                    <source media="(min-width: 768px)" srcset="image/image:bakery-feature-large_c.png">
+                    <img src="image/image:bakery-feature-small_c.png" alt="Display case of freshly baked cookies, pastries, and sweet breads at North Star Bakery" width="600">
+                </picture>
+                <p>At North Star Bakery, we craft small-batch Nordic-inspired breads, laminated pastries, and seasonal galettes using regional flour, cultured butter, and long, slow fermentation.</p>
+            </div>
         </section>
         <section>
             <h2>Customer Favorites</h2>
-            <ul>
-                <li><strong>Country Sourdough Boule:</strong> Naturally leavened for 24 hours with a crisp, caramelized crust and open crumb.</li>
-                <li><strong>Cardamom Knot:</strong> Braided brioche dough swirled with freshly ground green cardamom and pearl sugar.</li>
-                <li><strong>Apple Cardamom Galette:</strong> Rustic hand-folded pastry filled with local orchard apples and warm spices.</li>
-            </ul>
+            <div class="card-grid">
+                <article>
+                    <h3>Country Sourdough Boule</h3>
+                    <p>Naturally leavened for 24 hours with a crisp, caramelized crust and open crumb.</p>
+                </article>
+                <article>
+                    <h3>Cardamom Knot</h3>
+                    <p>Braided brioche dough swirled with freshly ground green cardamom and pearl sugar.</p>
+                </article>
+                <article>
+                    <h3>Apple Cardamom Galette</h3>
+                    <p>Rustic hand-folded pastry filled with local orchard apples and warm spices.</p>
+                </article>
+            </div>
             <p><a href="products.html">Explore our full daily menu</a> or <a href="contact.html">request a custom catering order</a>.</p>
         </section>
     </main>
